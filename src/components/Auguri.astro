@@ -1,0 +1,52 @@
+---
+// Sezione stagionale: per toglierla basta rimuovere <Auguri /> da src/pages/index.astro
+---
+
+<section class="px-5 pt-24 pb-14 md:pb-20 bg-brand-snow" id="auguri">
+  <div class="auguri-foto mx-auto">
+    <picture>
+      <source
+        type="image/webp"
+        srcset="/img/auguri-2027-900.webp 900w, /img/auguri-2027-1600.webp 1600w, /img/auguri-2027-2400.webp 2400w"
+        sizes="(min-width: 1280px) 1240px, 95vw"
+      />
+      <img
+        src="/img/auguri-2027.jpg"
+        alt="Foto di gruppo dello Sci Club Orezzo: atleti, allenatori e dirigenti con la divisa della società"
+        width="1600"
+        height="900"
+        fetchpriority="high"
+        class="block w-full h-auto border-2 border-brand-dark shadow-[4px_4px_0_#1A1A1A]"
+      />
+    </picture>
+  </div>
+
+  <div class="max-w-3xl mx-auto text-center mt-8 md:mt-10">
+    <h2 class="font-cursive text-brand-blue text-[clamp(2.75rem,7vw,5rem)] leading-none mb-6">
+      Buon 2027 a tutti!
+    </h2>
+    <div class="space-y-4 text-base md:text-lg leading-relaxed text-brand-dark/80">
+      <p>
+        Ai nostri atleti, che ogni settimana mettono impegno e passione sugli sci.
+        Alle famiglie, che li accompagnano in pista e fanno il tifo al traguardo.
+        Agli allenatori, ai dirigenti e ai volontari, che dedicano il loro tempo alla società.
+        Agli sponsor e a tutti gli amici che ci sostengono.
+      </p>
+      <p>
+        Grazie di cuore: lo Sci Club Orezzo siete voi. Vi auguriamo il miglior inizio d’anno possibile,
+        con tanta salute, tanta neve e tante belle giornate da vivere insieme.
+      </p>
+    </div>
+    <p class="mt-6 font-display font-bold text-brand-dark text-lg">
+      Buon anno dallo Sci Club Orezzo
+    </p>
+  </div>
+</section>
+
+<style>
+  /* Foto sempre intera; su desktop lascia spazio al titolo nella prima schermata */
+  .auguri-foto { max-width: 1240px; }
+  @media (min-width: 768px) {
+    .auguri-foto { max-width: min(1240px, max(640px, calc((100svh - 230px) * 16 / 9))); }
+  }
+</style>
