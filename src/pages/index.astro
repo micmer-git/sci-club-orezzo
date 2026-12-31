@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Auguri from '../components/Auguri.astro';
 import { SITE, BOARD, SPONSORS, FEATURED_EVENT, GALLERY_IMAGES, NOTABLE_ATHLETES, RESULTS, COACHING_STAFF } from '../data/site.js';
 const recentPodiums = RESULTS.filter(r => r.podium && r.pos > 0).slice(0, 6);
 ---
@@ -8,6 +9,9 @@ const recentPodiums = RESULTS.filter(r => r.podium && r.pos > 0).slice(0, 6);
   title="Sci Club Orezzo — Sci Alpino dal 1968"
   description="ASD Sci Club Orezzo Valseriana, societa di sci alpino fondata nel 1968 a Orezzo, Gazzaniga, Valle Seriana. 57 atleti agonisti, vivaio giovanile, gare FISI."
 >
+
+  <!-- ========== AUGURI 2027 (stagionale) ========== -->
+  <Auguri />
 
   <!-- ========== HERO ========== -->
   <section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-brand-dark snow-overlay" id="hero">
